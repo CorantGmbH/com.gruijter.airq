@@ -55,7 +55,7 @@ class MyDriver extends Driver {
 					pollInterval: 10,
 				},
 				// capabilities: ['measure_health', 'measure_perf', 'measure_temperature', 'measure_humidity', 'measure_humidity_abs',
-				// 	'measure_dew_point', 'measure_pressure',	'measure_noise', 'measure_voc',	'measure_so2', 'measure_co', 'measure_no2',
+				// 	'measure_dew_point', 'measure_pressure',	'measure_noise',  'measure_voc', 'measure_radon',	'measure_so2', 'measure_co', 'measure_no2',
 				// 	'measure_o3', 'measure_o2', 'measure_co2', 'measure_pm1', 'measure_pm25', 'measure_pm10', 'alarm_fire', 'alarm_gas',
 				// 	'alarm_health', 'alarm_perf'],
 			}));

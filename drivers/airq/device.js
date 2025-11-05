@@ -37,6 +37,7 @@ const capabilityMap = {
 	measure_noise: 'sound', // [ 41.5, 4.9 ]
 	'measure_noise.max': 'sound_max', // [ 85.6, 1.9 ]
 	measure_voc: 'tvoc', // [ 114, 17.1 ]
+	measure_radon: 'radon', // [ 79.9, 632.1 ]
 	measure_so2: 'so2', // [ 70.29, 136 ]
 	measure_co: 'co', // [ 1.409, 0.1 ]
 	measure_no2: 'no2', // [ -727.27, 42.3 ]
@@ -301,6 +302,7 @@ data:
 {
   pressure_rel: [ 1016.68, 2.21 ],
   tvoc: [ 3835, 706 ],
+  radon: [ 79.9, 632.1 ],
   pm2_5: [ 1, 10 ],
   DeviceID: 'xxxxxxxxb33faa8exxxxxxxxxxxxxxxx',
   Status: 'OK',

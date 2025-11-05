@@ -15,6 +15,7 @@
     "measure_noise",
     "measure_noise.max",
     "measure_voc",
+    "measure_radon",
     "measure_so2",
     "measure_co",
     "measure_no2",

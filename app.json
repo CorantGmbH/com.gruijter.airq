@@ -345,6 +345,30 @@
       },
       {
         "title": {
+          "en": "Radon concentration changed"
+        },
+        "highlight": true,
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=airq"
+          }
+        ],
+        "tokens": [
+          {
+            "name": "measure_radon",
+            "type": "number",
+            "title": {
+			  "en": "Radon concentration (Bq/m^3)"
+            },
+            "example": 79
+          }
+        ],
+        "id": "measure_radon_changed"
+      },
+      {
+        "title": {
           "en": "The tVOC-level changed"
         },
         "highlight": true,
@@ -1021,6 +1045,21 @@
       "insights": true,
       "uiComponent": "sensor",
       "icon": "./assets/measure_virus.svg"
+    },
+    "measure_radon": {
+      "type": "number",
+      "title": {
+		"en": "Radon"
+      },
+      "units": {
+		"en": "Bq/m^3"
+      },
+      "decimals": 3,
+      "getable": true,
+      "setable": false,
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "./assets/measure_radon.svg"
     },
     "measure_voc": {
       "type": "number",
