@@ -345,7 +345,7 @@
       },
       {
         "title": {
-          "en": "Radon concentration changed"
+          "en": "Radon level changed"
         },
         "highlight": true,
         "args": [
@@ -360,7 +360,7 @@
             "name": "measure_radon",
             "type": "number",
             "title": {
-			  "en": "Radon concentration (Bq/m^3)"
+			  "en": "Radon level"
             },
             "example": 79
           }
